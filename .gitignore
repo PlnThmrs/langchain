@@ -1,0 +1,26 @@
+#Fichier à push dans Git:
+#main
+#pyproject
+#readme
+#uv.lock
+#SMA.ipynb
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+
+#variables d'environnement
+.env
+
+#Autres
+OpenAI_API_Key.txt
+Groq_API_Key.txt
+.python-version
